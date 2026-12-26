@@ -1,0 +1,17 @@
+name: ringscope
+services:
+  inspection:
+    build: .
+    ports:
+      - "127.0.0.1:8051:8040"
+    cap_drop: ["ALL"]
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u;u.urlopen('http://127.0.0.1:8040/healthz',timeout=4).read()"]
+      start_period: 60s
+      timeout: 7s
+      interval: 5s
+      retries: 5

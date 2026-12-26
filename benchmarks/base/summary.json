@@ -1,0 +1,144 @@
+{
+  "images": {
+    "count": 96,
+    "unlocated": [],
+    "decisions": {
+      "patchcore": {
+        "auc": 1.0,
+        "tp": 48,
+        "fp": 0,
+        "fn": 0,
+        "tn": 48,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "autoencoder": {
+        "auc": 0.8668,
+        "tp": 36,
+        "fp": 0,
+        "fn": 12,
+        "tn": 48,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571
+      },
+      "fusion": {
+        "auc": 1.0,
+        "tp": 48,
+        "fp": 0,
+        "fn": 0,
+        "tn": 48,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "pointing": {
+      "hits": 48,
+      "tested": 48
+    },
+    "review": 3
+  },
+  "images_shift": {
+    "count": 96,
+    "unlocated": [],
+    "decisions": {
+      "patchcore": {
+        "auc": 1.0,
+        "tp": 48,
+        "fp": 48,
+        "fn": 0,
+        "tn": 0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      "autoencoder": {
+        "auc": 0.7973,
+        "tp": 38,
+        "fp": 12,
+        "fn": 10,
+        "tn": 36,
+        "precision": 0.76,
+        "recall": 0.7917,
+        "f1": 0.7755
+      },
+      "fusion": {
+        "auc": 0.9813,
+        "tp": 48,
+        "fp": 25,
+        "fn": 0,
+        "tn": 23,
+        "precision": 0.6575,
+        "recall": 1.0,
+        "f1": 0.7934
+      }
+    },
+    "pointing": {
+      "hits": 43,
+      "tested": 48
+    },
+    "review": 23
+  },
+  "video": {
+    "frames": 181,
+    "measurements": 72,
+    "objects": 12,
+    "status": {
+      "pass": 7,
+      "review": 0,
+      "reject": 5
+    },
+    "median": {
+      "auc": 1.0,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "tn": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "maximum": {
+      "auc": 1.0,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "tn": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "video_shift": {
+    "frames": 181,
+    "measurements": 72,
+    "objects": 12,
+    "status": {
+      "pass": 2,
+      "review": 5,
+      "reject": 5
+    },
+    "median": {
+      "auc": 1.0,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "tn": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "maximum": {
+      "auc": 0.8857,
+      "tp": 5,
+      "fp": 7,
+      "fn": 0,
+      "tn": 0,
+      "precision": 0.4167,
+      "recall": 1.0,
+      "f1": 0.5882
+    }
+  }
+}

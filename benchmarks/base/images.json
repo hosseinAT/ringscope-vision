@@ -1,0 +1,811 @@
+{
+  "count": 96,
+  "unlocated": [],
+  "decisions": {
+    "patchcore": {
+      "auc": 1.0,
+      "tp": 48,
+      "fp": 0,
+      "fn": 0,
+      "tn": 48,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "autoencoder": {
+      "auc": 0.8668,
+      "tp": 36,
+      "fp": 0,
+      "fn": 12,
+      "tn": 48,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571
+    },
+    "fusion": {
+      "auc": 1.0,
+      "tp": 48,
+      "fp": 0,
+      "fn": 0,
+      "tn": 48,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "pointing": {
+    "hits": 48,
+    "tested": 48
+  },
+  "review": 3,
+  "cases": [
+    {
+      "seed": 51000,
+      "fault": "normal",
+      "patchcore": 0.92315,
+      "autoencoder": 0.96295,
+      "fusion": 0.94106,
+      "localized": null
+    },
+    {
+      "seed": 51001,
+      "fault": "normal",
+      "patchcore": 0.91215,
+      "autoencoder": 1.03874,
+      "fusion": 0.96912,
+      "localized": null
+    },
+    {
+      "seed": 51002,
+      "fault": "normal",
+      "patchcore": 0.88623,
+      "autoencoder": 0.95812,
+      "fusion": 0.91858,
+      "localized": null
+    },
+    {
+      "seed": 51003,
+      "fault": "normal",
+      "patchcore": 0.81359,
+      "autoencoder": 0.99573,
+      "fusion": 0.89555,
+      "localized": null
+    },
+    {
+      "seed": 51004,
+      "fault": "normal",
+      "patchcore": 0.81845,
+      "autoencoder": 0.92123,
+      "fusion": 0.8647,
+      "localized": null
+    },
+    {
+      "seed": 51005,
+      "fault": "normal",
+      "patchcore": 0.81314,
+      "autoencoder": 0.99577,
+      "fusion": 0.89532,
+      "localized": null
+    },
+    {
+      "seed": 51006,
+      "fault": "normal",
+      "patchcore": 0.85769,
+      "autoencoder": 0.9422,
+      "fusion": 0.89572,
+      "localized": null
+    },
+    {
+      "seed": 51007,
+      "fault": "normal",
+      "patchcore": 0.8943,
+      "autoencoder": 0.9087,
+      "fusion": 0.90078,
+      "localized": null
+    },
+    {
+      "seed": 51008,
+      "fault": "normal",
+      "patchcore": 0.89455,
+      "autoencoder": 0.91787,
+      "fusion": 0.90505,
+      "localized": null
+    },
+    {
+      "seed": 51009,
+      "fault": "normal",
+      "patchcore": 0.81877,
+      "autoencoder": 0.94622,
+      "fusion": 0.87612,
+      "localized": null
+    },
+    {
+      "seed": 51010,
+      "fault": "normal",
+      "patchcore": 0.79164,
+      "autoencoder": 0.88398,
+      "fusion": 0.83319,
+      "localized": null
+    },
+    {
+      "seed": 51011,
+      "fault": "normal",
+      "patchcore": 0.86117,
+      "autoencoder": 0.86983,
+      "fusion": 0.86507,
+      "localized": null
+    },
+    {
+      "seed": 51012,
+      "fault": "normal",
+      "patchcore": 0.8805,
+      "autoencoder": 0.98741,
+      "fusion": 0.92861,
+      "localized": null
+    },
+    {
+      "seed": 51013,
+      "fault": "normal",
+      "patchcore": 0.77089,
+      "autoencoder": 0.88697,
+      "fusion": 0.82313,
+      "localized": null
+    },
+    {
+      "seed": 51014,
+      "fault": "normal",
+      "patchcore": 0.83312,
+      "autoencoder": 0.84865,
+      "fusion": 0.84011,
+      "localized": null
+    },
+    {
+      "seed": 51015,
+      "fault": "normal",
+      "patchcore": 0.92517,
+      "autoencoder": 0.91295,
+      "fusion": 0.91967,
+      "localized": null
+    },
+    {
+      "seed": 51016,
+      "fault": "normal",
+      "patchcore": 0.87341,
+      "autoencoder": 0.95585,
+      "fusion": 0.91051,
+      "localized": null
+    },
+    {
+      "seed": 51017,
+      "fault": "normal",
+      "patchcore": 0.86659,
+      "autoencoder": 0.9722,
+      "fusion": 0.91412,
+      "localized": null
+    },
+    {
+      "seed": 51018,
+      "fault": "normal",
+      "patchcore": 0.83651,
+      "autoencoder": 0.88917,
+      "fusion": 0.86021,
+      "localized": null
+    },
+    {
+      "seed": 51019,
+      "fault": "normal",
+      "patchcore": 0.89477,
+      "autoencoder": 0.9665,
+      "fusion": 0.92705,
+      "localized": null
+    },
+    {
+      "seed": 51020,
+      "fault": "normal",
+      "patchcore": 0.85541,
+      "autoencoder": 1.04618,
+      "fusion": 0.94126,
+      "localized": null
+    },
+    {
+      "seed": 51021,
+      "fault": "normal",
+      "patchcore": 0.8758,
+      "autoencoder": 0.95752,
+      "fusion": 0.91257,
+      "localized": null
+    },
+    {
+      "seed": 51022,
+      "fault": "normal",
+      "patchcore": 0.93651,
+      "autoencoder": 1.02725,
+      "fusion": 0.97734,
+      "localized": null
+    },
+    {
+      "seed": 51023,
+      "fault": "normal",
+      "patchcore": 0.88943,
+      "autoencoder": 0.90465,
+      "fusion": 0.89628,
+      "localized": null
+    },
+    {
+      "seed": 51024,
+      "fault": "normal",
+      "patchcore": 0.8239,
+      "autoencoder": 0.91227,
+      "fusion": 0.86367,
+      "localized": null
+    },
+    {
+      "seed": 51025,
+      "fault": "normal",
+      "patchcore": 0.92934,
+      "autoencoder": 1.02773,
+      "fusion": 0.97362,
+      "localized": null
+    },
+    {
+      "seed": 51026,
+      "fault": "normal",
+      "patchcore": 0.81545,
+      "autoencoder": 0.92442,
+      "fusion": 0.86449,
+      "localized": null
+    },
+    {
+      "seed": 51027,
+      "fault": "normal",
+      "patchcore": 0.85665,
+      "autoencoder": 0.89621,
+      "fusion": 0.87445,
+      "localized": null
+    },
+    {
+      "seed": 51028,
+      "fault": "normal",
+      "patchcore": 0.81485,
+      "autoencoder": 0.93673,
+      "fusion": 0.86969,
+      "localized": null
+    },
+    {
+      "seed": 51029,
+      "fault": "normal",
+      "patchcore": 0.88739,
+      "autoencoder": 0.87239,
+      "fusion": 0.88064,
+      "localized": null
+    },
+    {
+      "seed": 51030,
+      "fault": "normal",
+      "patchcore": 0.92772,
+      "autoencoder": 0.84996,
+      "fusion": 0.89273,
+      "localized": null
+    },
+    {
+      "seed": 51031,
+      "fault": "normal",
+      "patchcore": 0.89634,
+      "autoencoder": 0.98562,
+      "fusion": 0.93652,
+      "localized": null
+    },
+    {
+      "seed": 51032,
+      "fault": "normal",
+      "patchcore": 0.88441,
+      "autoencoder": 0.92035,
+      "fusion": 0.90059,
+      "localized": null
+    },
+    {
+      "seed": 51033,
+      "fault": "normal",
+      "patchcore": 0.80639,
+      "autoencoder": 0.90772,
+      "fusion": 0.85199,
+      "localized": null
+    },
+    {
+      "seed": 51034,
+      "fault": "normal",
+      "patchcore": 0.86152,
+      "autoencoder": 0.84759,
+      "fusion": 0.85525,
+      "localized": null
+    },
+    {
+      "seed": 51035,
+      "fault": "normal",
+      "patchcore": 0.81464,
+      "autoencoder": 0.91395,
+      "fusion": 0.85933,
+      "localized": null
+    },
+    {
+      "seed": 51036,
+      "fault": "normal",
+      "patchcore": 0.78379,
+      "autoencoder": 0.91383,
+      "fusion": 0.84231,
+      "localized": null
+    },
+    {
+      "seed": 51037,
+      "fault": "normal",
+      "patchcore": 0.87547,
+      "autoencoder": 0.88261,
+      "fusion": 0.87869,
+      "localized": null
+    },
+    {
+      "seed": 51038,
+      "fault": "normal",
+      "patchcore": 0.82909,
+      "autoencoder": 0.96907,
+      "fusion": 0.89208,
+      "localized": null
+    },
+    {
+      "seed": 51039,
+      "fault": "normal",
+      "patchcore": 0.90742,
+      "autoencoder": 0.9523,
+      "fusion": 0.92761,
+      "localized": null
+    },
+    {
+      "seed": 51040,
+      "fault": "normal",
+      "patchcore": 0.81554,
+      "autoencoder": 0.9129,
+      "fusion": 0.85935,
+      "localized": null
+    },
+    {
+      "seed": 51041,
+      "fault": "normal",
+      "patchcore": 0.79138,
+      "autoencoder": 0.98423,
+      "fusion": 0.87816,
+      "localized": null
+    },
+    {
+      "seed": 51042,
+      "fault": "normal",
+      "patchcore": 0.86019,
+      "autoencoder": 0.91871,
+      "fusion": 0.88652,
+      "localized": null
+    },
+    {
+      "seed": 51043,
+      "fault": "normal",
+      "patchcore": 0.87353,
+      "autoencoder": 0.90374,
+      "fusion": 0.88713,
+      "localized": null
+    },
+    {
+      "seed": 51044,
+      "fault": "normal",
+      "patchcore": 0.86357,
+      "autoencoder": 0.91925,
+      "fusion": 0.88862,
+      "localized": null
+    },
+    {
+      "seed": 51045,
+      "fault": "normal",
+      "patchcore": 0.85781,
+      "autoencoder": 0.88766,
+      "fusion": 0.87124,
+      "localized": null
+    },
+    {
+      "seed": 51046,
+      "fault": "normal",
+      "patchcore": 0.85054,
+      "autoencoder": 0.85421,
+      "fusion": 0.85219,
+      "localized": null
+    },
+    {
+      "seed": 51047,
+      "fault": "normal",
+      "patchcore": 0.83873,
+      "autoencoder": 0.98375,
+      "fusion": 0.90399,
+      "localized": null
+    },
+    {
+      "seed": 51048,
+      "fault": "scratch",
+      "patchcore": 2.67644,
+      "autoencoder": 1.33992,
+      "fusion": 2.075,
+      "localized": true
+    },
+    {
+      "seed": 51049,
+      "fault": "pit",
+      "patchcore": 2.57106,
+      "autoencoder": 2.11461,
+      "fusion": 2.36566,
+      "localized": true
+    },
+    {
+      "seed": 51050,
+      "fault": "stain",
+      "patchcore": 1.90962,
+      "autoencoder": 1.58535,
+      "fusion": 1.7637,
+      "localized": true
+    },
+    {
+      "seed": 51051,
+      "fault": "hairline",
+      "patchcore": 2.3921,
+      "autoencoder": 0.89539,
+      "fusion": 1.71858,
+      "localized": true
+    },
+    {
+      "seed": 51052,
+      "fault": "scratch",
+      "patchcore": 2.6195,
+      "autoencoder": 1.32102,
+      "fusion": 2.03519,
+      "localized": true
+    },
+    {
+      "seed": 51053,
+      "fault": "pit",
+      "patchcore": 2.6449,
+      "autoencoder": 2.58857,
+      "fusion": 2.61955,
+      "localized": true
+    },
+    {
+      "seed": 51054,
+      "fault": "stain",
+      "patchcore": 2.12229,
+      "autoencoder": 1.83842,
+      "fusion": 1.99455,
+      "localized": true
+    },
+    {
+      "seed": 51055,
+      "fault": "hairline",
+      "patchcore": 2.30789,
+      "autoencoder": 0.84439,
+      "fusion": 1.64932,
+      "localized": true
+    },
+    {
+      "seed": 51056,
+      "fault": "scratch",
+      "patchcore": 2.71166,
+      "autoencoder": 1.50712,
+      "fusion": 2.16962,
+      "localized": true
+    },
+    {
+      "seed": 51057,
+      "fault": "pit",
+      "patchcore": 2.682,
+      "autoencoder": 2.07482,
+      "fusion": 2.40877,
+      "localized": true
+    },
+    {
+      "seed": 51058,
+      "fault": "stain",
+      "patchcore": 1.9277,
+      "autoencoder": 1.74441,
+      "fusion": 1.84522,
+      "localized": true
+    },
+    {
+      "seed": 51059,
+      "fault": "hairline",
+      "patchcore": 2.30469,
+      "autoencoder": 0.93225,
+      "fusion": 1.68709,
+      "localized": true
+    },
+    {
+      "seed": 51060,
+      "fault": "scratch",
+      "patchcore": 2.78516,
+      "autoencoder": 1.65778,
+      "fusion": 2.27784,
+      "localized": true
+    },
+    {
+      "seed": 51061,
+      "fault": "pit",
+      "patchcore": 2.66343,
+      "autoencoder": 2.30913,
+      "fusion": 2.504,
+      "localized": true
+    },
+    {
+      "seed": 51062,
+      "fault": "stain",
+      "patchcore": 1.79619,
+      "autoencoder": 1.68879,
+      "fusion": 1.74786,
+      "localized": true
+    },
+    {
+      "seed": 51063,
+      "fault": "hairline",
+      "patchcore": 2.52003,
+      "autoencoder": 0.89917,
+      "fusion": 1.79064,
+      "localized": true
+    },
+    {
+      "seed": 51064,
+      "fault": "scratch",
+      "patchcore": 2.6669,
+      "autoencoder": 1.54484,
+      "fusion": 2.16197,
+      "localized": true
+    },
+    {
+      "seed": 51065,
+      "fault": "pit",
+      "patchcore": 2.72344,
+      "autoencoder": 2.49212,
+      "fusion": 2.61935,
+      "localized": true
+    },
+    {
+      "seed": 51066,
+      "fault": "stain",
+      "patchcore": 2.15148,
+      "autoencoder": 1.73796,
+      "fusion": 1.9654,
+      "localized": true
+    },
+    {
+      "seed": 51067,
+      "fault": "hairline",
+      "patchcore": 2.42171,
+      "autoencoder": 1.04953,
+      "fusion": 1.80423,
+      "localized": true
+    },
+    {
+      "seed": 51068,
+      "fault": "scratch",
+      "patchcore": 2.56456,
+      "autoencoder": 1.43469,
+      "fusion": 2.05611,
+      "localized": true
+    },
+    {
+      "seed": 51069,
+      "fault": "pit",
+      "patchcore": 2.68074,
+      "autoencoder": 2.30342,
+      "fusion": 2.51095,
+      "localized": true
+    },
+    {
+      "seed": 51070,
+      "fault": "stain",
+      "patchcore": 1.82337,
+      "autoencoder": 1.62407,
+      "fusion": 1.73368,
+      "localized": true
+    },
+    {
+      "seed": 51071,
+      "fault": "hairline",
+      "patchcore": 2.38228,
+      "autoencoder": 0.93326,
+      "fusion": 1.73022,
+      "localized": true
+    },
+    {
+      "seed": 51072,
+      "fault": "scratch",
+      "patchcore": 2.70937,
+      "autoencoder": 1.57439,
+      "fusion": 2.19863,
+      "localized": true
+    },
+    {
+      "seed": 51073,
+      "fault": "pit",
+      "patchcore": 2.66829,
+      "autoencoder": 2.41106,
+      "fusion": 2.55254,
+      "localized": true
+    },
+    {
+      "seed": 51074,
+      "fault": "stain",
+      "patchcore": 1.9529,
+      "autoencoder": 1.63265,
+      "fusion": 1.80879,
+      "localized": true
+    },
+    {
+      "seed": 51075,
+      "fault": "hairline",
+      "patchcore": 2.05672,
+      "autoencoder": 0.9241,
+      "fusion": 1.54704,
+      "localized": true
+    },
+    {
+      "seed": 51076,
+      "fault": "scratch",
+      "patchcore": 2.6557,
+      "autoencoder": 1.49859,
+      "fusion": 2.135,
+      "localized": true
+    },
+    {
+      "seed": 51077,
+      "fault": "pit",
+      "patchcore": 2.54169,
+      "autoencoder": 2.32879,
+      "fusion": 2.44589,
+      "localized": true
+    },
+    {
+      "seed": 51078,
+      "fault": "stain",
+      "patchcore": 2.07252,
+      "autoencoder": 1.9742,
+      "fusion": 2.02828,
+      "localized": true
+    },
+    {
+      "seed": 51079,
+      "fault": "hairline",
+      "patchcore": 2.44848,
+      "autoencoder": 0.93712,
+      "fusion": 1.76837,
+      "localized": true
+    },
+    {
+      "seed": 51080,
+      "fault": "scratch",
+      "patchcore": 2.72179,
+      "autoencoder": 1.8021,
+      "fusion": 2.30793,
+      "localized": true
+    },
+    {
+      "seed": 51081,
+      "fault": "pit",
+      "patchcore": 2.56129,
+      "autoencoder": 2.66589,
+      "fusion": 2.60836,
+      "localized": true
+    },
+    {
+      "seed": 51082,
+      "fault": "stain",
+      "patchcore": 1.97409,
+      "autoencoder": 1.52565,
+      "fusion": 1.77229,
+      "localized": true
+    },
+    {
+      "seed": 51083,
+      "fault": "hairline",
+      "patchcore": 2.16906,
+      "autoencoder": 0.95851,
+      "fusion": 1.62431,
+      "localized": true
+    },
+    {
+      "seed": 51084,
+      "fault": "scratch",
+      "patchcore": 2.74138,
+      "autoencoder": 1.55815,
+      "fusion": 2.20893,
+      "localized": true
+    },
+    {
+      "seed": 51085,
+      "fault": "pit",
+      "patchcore": 2.49965,
+      "autoencoder": 2.23515,
+      "fusion": 2.38062,
+      "localized": true
+    },
+    {
+      "seed": 51086,
+      "fault": "stain",
+      "patchcore": 1.87084,
+      "autoencoder": 1.81271,
+      "fusion": 1.84468,
+      "localized": true
+    },
+    {
+      "seed": 51087,
+      "fault": "hairline",
+      "patchcore": 2.24762,
+      "autoencoder": 0.85776,
+      "fusion": 1.62218,
+      "localized": true
+    },
+    {
+      "seed": 51088,
+      "fault": "scratch",
+      "patchcore": 2.66778,
+      "autoencoder": 1.58107,
+      "fusion": 2.17876,
+      "localized": true
+    },
+    {
+      "seed": 51089,
+      "fault": "pit",
+      "patchcore": 2.49152,
+      "autoencoder": 2.35122,
+      "fusion": 2.42838,
+      "localized": true
+    },
+    {
+      "seed": 51090,
+      "fault": "stain",
+      "patchcore": 2.04872,
+      "autoencoder": 1.44917,
+      "fusion": 1.77892,
+      "localized": true
+    },
+    {
+      "seed": 51091,
+      "fault": "hairline",
+      "patchcore": 2.24929,
+      "autoencoder": 0.85608,
+      "fusion": 1.62235,
+      "localized": true
+    },
+    {
+      "seed": 51092,
+      "fault": "scratch",
+      "patchcore": 2.76098,
+      "autoencoder": 1.51707,
+      "fusion": 2.20122,
+      "localized": true
+    },
+    {
+      "seed": 51093,
+      "fault": "pit",
+      "patchcore": 2.70455,
+      "autoencoder": 2.31313,
+      "fusion": 2.52841,
+      "localized": true
+    },
+    {
+      "seed": 51094,
+      "fault": "stain",
+      "patchcore": 2.00964,
+      "autoencoder": 1.94698,
+      "fusion": 1.98144,
+      "localized": true
+    },
+    {
+      "seed": 51095,
+      "fault": "hairline",
+      "patchcore": 2.17183,
+      "autoencoder": 1.04953,
+      "fusion": 1.6668,
+      "localized": true
+    }
+  ]
+}

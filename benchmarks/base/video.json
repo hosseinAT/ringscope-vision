@@ -1,0 +1,488 @@
+{
+  "frames": 181,
+  "measurements": 72,
+  "objects": 12,
+  "status": {
+    "pass": 7,
+    "review": 0,
+    "reject": 5
+  },
+  "median": {
+    "auc": 1.0,
+    "tp": 5,
+    "fp": 0,
+    "fn": 0,
+    "tn": 7,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "maximum": {
+    "auc": 1.0,
+    "tp": 5,
+    "fp": 0,
+    "fn": 0,
+    "tn": 7,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "cases": [
+    {
+      "id": 1,
+      "state": "pass",
+      "start": 9,
+      "end": 38,
+      "tick": 21,
+      "seconds": 1.75,
+      "score": 0.87436,
+      "patchcore": 0.8379,
+      "autoencoder": 0.9174,
+      "observations": [
+        {
+          "tick": 21,
+          "score": 0.87484
+        },
+        {
+          "tick": 22,
+          "score": 0.87388
+        },
+        {
+          "tick": 23,
+          "score": 0.87543
+        },
+        {
+          "tick": 24,
+          "score": 0.88047
+        },
+        {
+          "tick": 25,
+          "score": 0.87044
+        },
+        {
+          "tick": 26,
+          "score": 0.86901
+        }
+      ],
+      "fault": "normal"
+    },
+    {
+      "id": 2,
+      "state": "reject",
+      "start": 21,
+      "end": 50,
+      "tick": 36,
+      "seconds": 3.0,
+      "score": 2.19057,
+      "patchcore": 2.68903,
+      "autoencoder": 1.58141,
+      "observations": [
+        {
+          "tick": 33,
+          "score": 2.19148
+        },
+        {
+          "tick": 34,
+          "score": 2.19015
+        },
+        {
+          "tick": 35,
+          "score": 2.18985
+        },
+        {
+          "tick": 36,
+          "score": 2.19047
+        },
+        {
+          "tick": 37,
+          "score": 2.19141
+        },
+        {
+          "tick": 38,
+          "score": 2.19067
+        }
+      ],
+      "fault": "scratch"
+    },
+    {
+      "id": 3,
+      "state": "pass",
+      "start": 33,
+      "end": 62,
+      "tick": 45,
+      "seconds": 3.75,
+      "score": 0.86525,
+      "patchcore": 0.82145,
+      "autoencoder": 0.92012,
+      "observations": [
+        {
+          "tick": 45,
+          "score": 0.86413
+        },
+        {
+          "tick": 46,
+          "score": 0.88023
+        },
+        {
+          "tick": 47,
+          "score": 0.86051
+        },
+        {
+          "tick": 48,
+          "score": 0.86718
+        },
+        {
+          "tick": 49,
+          "score": 0.85931
+        },
+        {
+          "tick": 50,
+          "score": 0.86638
+        }
+      ],
+      "fault": "normal"
+    },
+    {
+      "id": 4,
+      "state": "reject",
+      "start": 45,
+      "end": 74,
+      "tick": 57,
+      "seconds": 4.75,
+      "score": 2.51597,
+      "patchcore": 2.65753,
+      "autoencoder": 2.3432,
+      "observations": [
+        {
+          "tick": 57,
+          "score": 2.51476
+        },
+        {
+          "tick": 58,
+          "score": 2.5129
+        },
+        {
+          "tick": 59,
+          "score": 2.51815
+        },
+        {
+          "tick": 60,
+          "score": 2.51718
+        },
+        {
+          "tick": 61,
+          "score": 2.51808
+        },
+        {
+          "tick": 62,
+          "score": 2.51447
+        }
+      ],
+      "fault": "pit"
+    },
+    {
+      "id": 5,
+      "state": "pass",
+      "start": 57,
+      "end": 86,
+      "tick": 69,
+      "seconds": 5.75,
+      "score": 0.83731,
+      "patchcore": 0.82875,
+      "autoencoder": 0.84587,
+      "observations": [
+        {
+          "tick": 69,
+          "score": 0.83699
+        },
+        {
+          "tick": 70,
+          "score": 0.8434
+        },
+        {
+          "tick": 71,
+          "score": 0.84361
+        },
+        {
+          "tick": 72,
+          "score": 0.83763
+        },
+        {
+          "tick": 73,
+          "score": 0.81525
+        },
+        {
+          "tick": 74,
+          "score": 0.83495
+        }
+      ],
+      "fault": "normal"
+    },
+    {
+      "id": 6,
+      "state": "reject",
+      "start": 69,
+      "end": 98,
+      "tick": 83,
+      "seconds": 6.9167,
+      "score": 1.73924,
+      "patchcore": 1.9348,
+      "autoencoder": 1.49952,
+      "observations": [
+        {
+          "tick": 81,
+          "score": 1.74022
+        },
+        {
+          "tick": 82,
+          "score": 1.73831
+        },
+        {
+          "tick": 83,
+          "score": 1.73895
+        },
+        {
+          "tick": 84,
+          "score": 1.73954
+        },
+        {
+          "tick": 85,
+          "score": 1.73405
+        },
+        {
+          "tick": 86,
+          "score": 1.74363
+        }
+      ],
+      "fault": "stain"
+    },
+    {
+      "id": 7,
+      "state": "pass",
+      "start": 81,
+      "end": 110,
+      "tick": 93,
+      "seconds": 7.75,
+      "score": 0.93107,
+      "patchcore": 0.94822,
+      "autoencoder": 0.91026,
+      "observations": [
+        {
+          "tick": 93,
+          "score": 0.92961
+        },
+        {
+          "tick": 94,
+          "score": 0.93253
+        },
+        {
+          "tick": 95,
+          "score": 0.92908
+        },
+        {
+          "tick": 96,
+          "score": 0.95114
+        },
+        {
+          "tick": 97,
+          "score": 0.95062
+        },
+        {
+          "tick": 98,
+          "score": 0.8844
+        }
+      ],
+      "fault": "normal"
+    },
+    {
+      "id": 8,
+      "state": "reject",
+      "start": 93,
+      "end": 122,
+      "tick": 105,
+      "seconds": 8.75,
+      "score": 1.64447,
+      "patchcore": 2.23758,
+      "autoencoder": 0.91807,
+      "observations": [
+        {
+          "tick": 105,
+          "score": 1.64435
+        },
+        {
+          "tick": 106,
+          "score": 1.64458
+        },
+        {
+          "tick": 107,
+          "score": 1.64901
+        },
+        {
+          "tick": 108,
+          "score": 1.64759
+        },
+        {
+          "tick": 109,
+          "score": 1.64321
+        },
+        {
+          "tick": 110,
+          "score": 1.64316
+        }
+      ],
+      "fault": "hairline"
+    },
+    {
+      "id": 9,
+      "state": "pass",
+      "start": 105,
+      "end": 134,
+      "tick": 117,
+      "seconds": 9.75,
+      "score": 0.90602,
+      "patchcore": 0.90511,
+      "autoencoder": 0.92196,
+      "observations": [
+        {
+          "tick": 117,
+          "score": 0.91057
+        },
+        {
+          "tick": 118,
+          "score": 0.90147
+        },
+        {
+          "tick": 119,
+          "score": 0.94219
+        },
+        {
+          "tick": 120,
+          "score": 0.94269
+        },
+        {
+          "tick": 121,
+          "score": 0.90034
+        },
+        {
+          "tick": 122,
+          "score": 0.89957
+        }
+      ],
+      "fault": "normal"
+    },
+    {
+      "id": 10,
+      "state": "reject",
+      "start": 117,
+      "end": 146,
+      "tick": 130,
+      "seconds": 10.8333,
+      "score": 2.24521,
+      "patchcore": 2.74757,
+      "autoencoder": 1.63292,
+      "observations": [
+        {
+          "tick": 129,
+          "score": 2.23656
+        },
+        {
+          "tick": 130,
+          "score": 2.2436
+        },
+        {
+          "tick": 131,
+          "score": 2.24316
+        },
+        {
+          "tick": 132,
+          "score": 2.24683
+        },
+        {
+          "tick": 133,
+          "score": 2.24733
+        },
+        {
+          "tick": 134,
+          "score": 2.24778
+        }
+      ],
+      "fault": "scratch"
+    },
+    {
+      "id": 11,
+      "state": "pass",
+      "start": 129,
+      "end": 158,
+      "tick": 141,
+      "seconds": 11.75,
+      "score": 0.85096,
+      "patchcore": 0.80474,
+      "autoencoder": 0.91082,
+      "observations": [
+        {
+          "tick": 141,
+          "score": 0.84794
+        },
+        {
+          "tick": 142,
+          "score": 0.8598
+        },
+        {
+          "tick": 143,
+          "score": 0.85399
+        },
+        {
+          "tick": 144,
+          "score": 0.84293
+        },
+        {
+          "tick": 145,
+          "score": 0.83907
+        },
+        {
+          "tick": 146,
+          "score": 0.86727
+        }
+      ],
+      "fault": "normal"
+    },
+    {
+      "id": 12,
+      "state": "pass",
+      "start": 141,
+      "end": 170,
+      "tick": 155,
+      "seconds": 12.9167,
+      "score": 0.86698,
+      "patchcore": 0.82129,
+      "autoencoder": 0.92458,
+      "observations": [
+        {
+          "tick": 153,
+          "score": 0.87702
+        },
+        {
+          "tick": 154,
+          "score": 0.87741
+        },
+        {
+          "tick": 155,
+          "score": 0.86579
+        },
+        {
+          "tick": 156,
+          "score": 0.86818
+        },
+        {
+          "tick": 157,
+          "score": 0.86308
+        },
+        {
+          "tick": 158,
+          "score": 0.8622
+        }
+      ],
+      "fault": "normal"
+    }
+  ]
+}

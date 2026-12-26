@@ -1,0 +1,488 @@
+{
+  "frames": 181,
+  "measurements": 72,
+  "objects": 12,
+  "status": {
+    "pass": 2,
+    "review": 5,
+    "reject": 5
+  },
+  "median": {
+    "auc": 1.0,
+    "tp": 5,
+    "fp": 0,
+    "fn": 0,
+    "tn": 7,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "maximum": {
+    "auc": 0.8857,
+    "tp": 5,
+    "fp": 7,
+    "fn": 0,
+    "tn": 0,
+    "precision": 0.4167,
+    "recall": 1.0,
+    "f1": 0.5882
+  },
+  "cases": [
+    {
+      "id": 1,
+      "state": "review",
+      "start": 9,
+      "end": 38,
+      "tick": 21,
+      "seconds": 1.75,
+      "score": 1.03745,
+      "patchcore": 0.87,
+      "autoencoder": 1.24065,
+      "observations": [
+        {
+          "tick": 21,
+          "score": 1.03986
+        },
+        {
+          "tick": 22,
+          "score": 1.0346
+        },
+        {
+          "tick": 23,
+          "score": 1.035
+        },
+        {
+          "tick": 24,
+          "score": 2.23958
+        },
+        {
+          "tick": 25,
+          "score": 1.03504
+        },
+        {
+          "tick": 26,
+          "score": 1.03987
+        }
+      ],
+      "fault": "normal"
+    },
+    {
+      "id": 2,
+      "state": "reject",
+      "start": 21,
+      "end": 50,
+      "tick": 35,
+      "seconds": 2.9167,
+      "score": 2.05101,
+      "patchcore": 2.60972,
+      "autoencoder": 1.36522,
+      "observations": [
+        {
+          "tick": 33,
+          "score": 2.05179
+        },
+        {
+          "tick": 34,
+          "score": 2.04626
+        },
+        {
+          "tick": 35,
+          "score": 2.05126
+        },
+        {
+          "tick": 36,
+          "score": 2.39055
+        },
+        {
+          "tick": 37,
+          "score": 2.05076
+        },
+        {
+          "tick": 38,
+          "score": 2.04863
+        }
+      ],
+      "fault": "scratch"
+    },
+    {
+      "id": 3,
+      "state": "pass",
+      "start": 33,
+      "end": 62,
+      "tick": 49,
+      "seconds": 4.0833,
+      "score": 0.93134,
+      "patchcore": 0.85329,
+      "autoencoder": 1.03157,
+      "observations": [
+        {
+          "tick": 45,
+          "score": 0.91359
+        },
+        {
+          "tick": 46,
+          "score": 0.93211
+        },
+        {
+          "tick": 47,
+          "score": 0.92787
+        },
+        {
+          "tick": 48,
+          "score": 2.33063
+        },
+        {
+          "tick": 49,
+          "score": 0.93132
+        },
+        {
+          "tick": 50,
+          "score": 0.93136
+        }
+      ],
+      "fault": "normal"
+    },
+    {
+      "id": 4,
+      "state": "reject",
+      "start": 45,
+      "end": 74,
+      "tick": 58,
+      "seconds": 4.8333,
+      "score": 2.54565,
+      "patchcore": 2.66633,
+      "autoencoder": 2.40136,
+      "observations": [
+        {
+          "tick": 57,
+          "score": 2.54215
+        },
+        {
+          "tick": 58,
+          "score": 2.5448
+        },
+        {
+          "tick": 59,
+          "score": 2.54734
+        },
+        {
+          "tick": 60,
+          "score": 2.55149
+        },
+        {
+          "tick": 61,
+          "score": 2.5465
+        },
+        {
+          "tick": 62,
+          "score": 2.53121
+        }
+      ],
+      "fault": "pit"
+    },
+    {
+      "id": 5,
+      "state": "review",
+      "start": 57,
+      "end": 86,
+      "tick": 69,
+      "seconds": 5.75,
+      "score": 1.03171,
+      "patchcore": 0.86743,
+      "autoencoder": 1.21325,
+      "observations": [
+        {
+          "tick": 69,
+          "score": 1.02997
+        },
+        {
+          "tick": 70,
+          "score": 1.03344
+        },
+        {
+          "tick": 71,
+          "score": 1.06519
+        },
+        {
+          "tick": 72,
+          "score": 2.30177
+        },
+        {
+          "tick": 73,
+          "score": 0.99841
+        },
+        {
+          "tick": 74,
+          "score": 0.98498
+        }
+      ],
+      "fault": "normal"
+    },
+    {
+      "id": 6,
+      "state": "reject",
+      "start": 69,
+      "end": 98,
+      "tick": 83,
+      "seconds": 6.9167,
+      "score": 1.74367,
+      "patchcore": 1.98226,
+      "autoencoder": 1.45548,
+      "observations": [
+        {
+          "tick": 81,
+          "score": 1.73067
+        },
+        {
+          "tick": 82,
+          "score": 1.73956
+        },
+        {
+          "tick": 83,
+          "score": 1.73956
+        },
+        {
+          "tick": 84,
+          "score": 2.45705
+        },
+        {
+          "tick": 85,
+          "score": 1.74778
+        },
+        {
+          "tick": 86,
+          "score": 1.78692
+        }
+      ],
+      "fault": "stain"
+    },
+    {
+      "id": 7,
+      "state": "pass",
+      "start": 81,
+      "end": 110,
+      "tick": 94,
+      "seconds": 7.8333,
+      "score": 0.94884,
+      "patchcore": 0.82786,
+      "autoencoder": 1.09671,
+      "observations": [
+        {
+          "tick": 93,
+          "score": 0.96143
+        },
+        {
+          "tick": 94,
+          "score": 0.94844
+        },
+        {
+          "tick": 95,
+          "score": 0.94924
+        },
+        {
+          "tick": 96,
+          "score": 2.3293
+        },
+        {
+          "tick": 97,
+          "score": 0.94617
+        },
+        {
+          "tick": 98,
+          "score": 0.93326
+        }
+      ],
+      "fault": "normal"
+    },
+    {
+      "id": 8,
+      "state": "reject",
+      "start": 93,
+      "end": 122,
+      "tick": 105,
+      "seconds": 8.75,
+      "score": 1.7388,
+      "patchcore": 2.21918,
+      "autoencoder": 1.14904,
+      "observations": [
+        {
+          "tick": 105,
+          "score": 1.7419
+        },
+        {
+          "tick": 106,
+          "score": 1.74226
+        },
+        {
+          "tick": 107,
+          "score": 1.7357
+        },
+        {
+          "tick": 108,
+          "score": 2.3045
+        },
+        {
+          "tick": 109,
+          "score": 1.73432
+        },
+        {
+          "tick": 110,
+          "score": 1.7315
+        }
+      ],
+      "fault": "hairline"
+    },
+    {
+      "id": 9,
+      "state": "review",
+      "start": 105,
+      "end": 134,
+      "tick": 118,
+      "seconds": 9.8333,
+      "score": 1.07508,
+      "patchcore": 0.84479,
+      "autoencoder": 1.35798,
+      "observations": [
+        {
+          "tick": 117,
+          "score": 1.04094
+        },
+        {
+          "tick": 118,
+          "score": 1.08019
+        },
+        {
+          "tick": 119,
+          "score": 1.05671
+        },
+        {
+          "tick": 120,
+          "score": 2.21409
+        },
+        {
+          "tick": 121,
+          "score": 1.06996
+        },
+        {
+          "tick": 122,
+          "score": 1.08437
+        }
+      ],
+      "fault": "normal"
+    },
+    {
+      "id": 10,
+      "state": "reject",
+      "start": 117,
+      "end": 146,
+      "tick": 133,
+      "seconds": 11.0833,
+      "score": 2.16023,
+      "patchcore": 2.68007,
+      "autoencoder": 1.52486,
+      "observations": [
+        {
+          "tick": 129,
+          "score": 2.15363
+        },
+        {
+          "tick": 130,
+          "score": 2.15687
+        },
+        {
+          "tick": 131,
+          "score": 2.16667
+        },
+        {
+          "tick": 132,
+          "score": 2.42277
+        },
+        {
+          "tick": 133,
+          "score": 2.15714
+        },
+        {
+          "tick": 134,
+          "score": 2.16332
+        }
+      ],
+      "fault": "scratch"
+    },
+    {
+      "id": 11,
+      "state": "review",
+      "start": 129,
+      "end": 158,
+      "tick": 142,
+      "seconds": 11.8333,
+      "score": 1.06965,
+      "patchcore": 0.89061,
+      "autoencoder": 1.30297,
+      "observations": [
+        {
+          "tick": 141,
+          "score": 1.04164
+        },
+        {
+          "tick": 142,
+          "score": 1.05188
+        },
+        {
+          "tick": 143,
+          "score": 1.04444
+        },
+        {
+          "tick": 144,
+          "score": 2.34098
+        },
+        {
+          "tick": 145,
+          "score": 1.08741
+        },
+        {
+          "tick": 146,
+          "score": 1.09807
+        }
+      ],
+      "fault": "normal"
+    },
+    {
+      "id": 12,
+      "state": "review",
+      "start": 141,
+      "end": 170,
+      "tick": 154,
+      "seconds": 12.8333,
+      "score": 1.07055,
+      "patchcore": 0.89197,
+      "autoencoder": 1.28881,
+      "observations": [
+        {
+          "tick": 153,
+          "score": 1.08374
+        },
+        {
+          "tick": 154,
+          "score": 1.07334
+        },
+        {
+          "tick": 155,
+          "score": 1.06776
+        },
+        {
+          "tick": 156,
+          "score": 2.3862
+        },
+        {
+          "tick": 157,
+          "score": 1.03468
+        },
+        {
+          "tick": 158,
+          "score": 1.01124
+        }
+      ],
+      "fault": "normal"
+    }
+  ]
+}

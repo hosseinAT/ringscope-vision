@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RingScope Vision · Sichtprüfung</title>
+<link rel="stylesheet" href="/ui/style.css">
+</head>
+<body>
+<header><div class="top">
+<div class="logo"><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="13" fill="none" stroke="#88ede2" stroke-width="5"/><path d="M17 0h3v11h-3zM17 25h3v11h-3zM0 17h11v3H0zM25 17h11v3H25z" fill="#16293b"/><circle cx="18" cy="18" r="5" fill="#e1fffa"/></svg>RingScope <b>Vision</b></div>
+<nav><button id="mainTab" class="selected">Prüflauf</button><button id="metricTab">Modellvergleich</button></nav>
+<span id="mode">Lokale Inferenz</span>
+</div></header>
+<main>
+<div class="hero"><div><div class="eyebrow">LINIE 01 &nbsp; / &nbsp; OBERFLÄCHENPRÜFUNG</div>
+<h1 id="pageTitle">Sichtprüfung am Förderband</h1></div>
+<div class="controls"><select id="demo" aria-label="Testaufnahme"><option value="line">Video · Standardlicht</option><option value="stress">Video · Störlicht</option><option value="image">Bild · Kratzer</option></select>
+<input type="file" id="file" hidden accept="image/png,image/jpeg,video/mp4"><button id="open" class="primary">Datei prüfen</button><button id="export">CSV exportieren ↓</button></div></div>
+<div id="message" role="status" hidden></div>
+<section id="review">
+<div id="summary"></div>
+<div class="deck">
+<article class="view">
+<div class="section"><h2 id="capture">Prüfkamera</h2><span id="videoMeta"></span></div>
+<div class="stage"><canvas id="frame" width="800" height="320" aria-label="Aufnahme mit Prüffenster und Ergebnissen"></canvas></div>
+<div class="playbar"><button id="play" aria-label="Wiedergabe starten oder pausieren">▶</button>
+<input id="time" type="range" min="0" max="0" value="0" aria-label="Aufnahmeposition">
+<output id="clock"></output></div>
+<div class="caption"><span>Gestrichelte Linien markieren das Messfenster.</span><span id="tick"></span></div>
+</article>
+<article class="detail">
+<div class="section"><h2 id="part">Bauteil</h2><span id="badge"></span></div>
+<div class="duo"><figure><img id="crop" alt="Normalisierte Ringoberfläche"><figcaption>Prüfausschnitt</figcaption></figure><figure><img id="heat" alt="Lokale Anomaliewerte"><figcaption>Fehlerkarte</figcaption></figure></div>
+<div id="scores"></div>
+<p id="explain"></p>
+</article>
+</div>
+<article class="batch"><div class="section"><h2>Bauteile im Prüflauf</h2>
+<select id="filter" aria-label="Bauteile filtern"><option value="all">Alle Ergebnisse</option><option value="reject">Ausschuss</option><option value="review">Nachprüfung</option><option value="pass">In Ordnung</option></select></div>
+<div id="parts"></div><p id="thresholds">Median je Bauteil. Ab 0,95 erfolgt eine Nachprüfung, ab 1,10 gilt das Teil als auffällig. Werte sind keine Wahrscheinlichkeiten.</p>
+</article>
+</section>
+<section id="metrics" hidden>
+<article><div class="section"><h2>Erkennung auf Einzelbildern</h2><select id="set" aria-label="Testbedingung"><option value="images_shift">Unschärfe und Belichtungswechsel</option><option value="images">Standardlicht</option></select></div>
+<p>96 synthetische Aufnahmen pro Bedingung, jeweils 48 Gutteile und 48 Fehlerteile. Für diesen Vergleich zählt nur die automatische Aussortierung ab 1,10.</p>
+<div class="table"><table><thead><tr><th>Training</th><th>Methode</th><th>Erkannte Fehler</th><th>Fehlalarme</th><th>F1</th><th>AUROC</th></tr></thead><tbody id="results"></tbody></table></div><p id="interpret"></p>
+</article>
+<article><h2>Videoanalyse bei kurzzeitigem Störlicht</h2>
+<div id="compare"></div><p>Für jeden der zwölf Ringe werden sechs Bilder ausgewertet. Das Störlicht trifft nur eine der sechs Aufnahmen. Die Entscheidung per Median dämpft den Einfluss dieses einen Bildes. Die Wirkung länger anhaltender Störungen kann abweichen.</p></article>
+</section>
+<footer><span id="footer">Synthetische Testreihe · Keine Maschinensteuerung</span><span id="fingerprint"></span></footer>
+</main><script src="/ui/desk.js"></script>
+</body></html>

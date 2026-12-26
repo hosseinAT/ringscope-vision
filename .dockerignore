@@ -1,0 +1,10 @@
+*
+!requirements.txt
+!benchmarks/
+!ringscope/
+**/__pycache__/
+**/*.pyc
+**/.env*
+**/*.pem
+**/*.key
+**/*.safetensors

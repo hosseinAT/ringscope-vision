@@ -1,0 +1,84 @@
+name: Inspection and Azure contract
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  OPENBLAS_NUM_THREADS: "1"
+  MKL_NUM_THREADS: "3"
+  RINGSCOPE_THREADS: "3"
+  AZURE_CORE_COLLECT_TELEMETRY: "no"
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    name: Vision, tracking and storage
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+      - name: Install pinned dependencies
+        run: |
+          python -m pip install -r requirements-dev.txt
+          python -m pip check
+      - name: Lint, typecheck and verify API contract
+        run: |
+          ruff format --check .
+          ruff check .
+          mypy ringscope
+          python -m ringscope openapi | diff -u docs/openapi.json -
+      - name: Generate data, train reconstructor and build the coreset
+        run: python -m ringscope prepare
+      - name: Image, tracking and model tests
+        run: python -m pytest -q --cov=ringscope --cov-report=term-missing --cov-fail-under=75
+      - name: Test upload, queue, retry and storage against Azurite
+        run: |
+          npm install --prefix "$RUNNER_TEMP/az" --no-fund --no-audit --ignore-scripts azurite@3.35.0
+          PATH="$RUNNER_TEMP/az/node_modules/.bin:$PATH" bash scripts/azure_local.sh
+      - name: Recompute evaluation results
+        run: python -m ringscope evaluate
+      - name: Test live and offline review interfaces
+        run: |
+          python -m playwright install --with-deps --only-shell chromium
+          python -m ringscope offline runtime/inspect.html
+          python scripts/browser_check.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-inspection
+          path: |
+            runtime/inspect.html
+            runtime/reports/*.json
+          retention-days: 7
+  packaging:
+    name: Container and Bicep
+    runs-on: ubuntu-latest
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Compile infrastructure without credentials
+        run: |
+          mkdir -p runtime
+          curl -fsSL --retry 3 https://github.com/Azure/bicep/releases/download/v0.38.5/bicep-linux-x64 -o "$RUNNER_TEMP/bicep"
+          echo "7853e83d533d93afc67d8ccec87b982edbd334137616ade14b994c6b774bde24  $RUNNER_TEMP/bicep" | sha256sum --check
+          chmod +x "$RUNNER_TEMP/bicep"
+          "$RUNNER_TEMP/bicep" build infra/main.bicep --outfile runtime/main.json
+          python3 scripts/check_infra.py runtime/main.json
+      - name: Verify the container end to end
+        run: |
+          set -euo pipefail
+          trap 'docker compose down' EXIT
+          docker compose up --build --wait --wait-timeout 240
+          python3 scripts/docker_check.py
