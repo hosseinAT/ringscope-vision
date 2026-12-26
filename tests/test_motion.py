@@ -115,3 +115,34 @@ def test_mask_is_not_available_to_the_detector(model):
     out = inspect(upload, model, previews=False)
     assert out["kind"] == "image" and len(out["events"]) == 1
     assert set(out["events"][0]).isdisjoint({"fault", "mask", "label", "crop", "map"})
+
+
+@pytest.mark.parametrize(
+    "good,reject,missing,reason",
+    [
+        (0, 8, 0, "no_conforming_parts"),
+        (1, 8, 0, "none"),
+        (0, 7, 0, "none"),
+        (3, 0, 1, "missing_measurement"),
+    ],
+)
+def test_review_does_not_change_raw_counts(good, reject, missing, reason):
+    from collections import Counter
+
+    from ringscope.pipeline import batch_review
+
+    counts = Counter({"pass": good, "reject": reject})
+    assert batch_review(counts, missing) == reason
+    assert counts["reject"] == reject
+
+
+def test_missing_track_is_visible_in_transfer_test():
+    from ringscope.robustness import compare
+
+    labels = [dict(frame=11, fault="normal"), dict(frame=23, fault="stain")]
+    report = compare(
+        [dict(tick=12, id=10, state="pass", score=0.5), dict(tick=90, id=11, state="pass", score=0.5)],
+        labels,
+        2,
+    )
+    assert report["unmatched_tracks"] == 1 and report["counts"]["fault"]["unseen"] == 1

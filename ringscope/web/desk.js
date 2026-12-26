@@ -229,11 +229,13 @@ async function load(file) {
     $("filter").value = "all";
     $("capture").textContent = file
       ? "Eigene Aufnahme"
-      : mode === "stress"
-        ? "Prüfkamera · Störlicht"
-        : mode === "image"
-          ? "Einzelbild · Kratzer"
-          : "Prüfkamera · Standardlicht";
+      : mode === "glare"
+        ? "Grenzfall · Dauerreflexion"
+        : mode === "stress"
+          ? "Prüfkamera · Störlicht"
+          : mode === "image"
+            ? "Einzelbild · Kratzer"
+            : "Prüfkamera · Standardlicht";
     $("videoMeta").textContent =
       report.width +
       " × " +
@@ -252,9 +254,13 @@ async function load(file) {
       true,
     );
     info(
-      report.unmeasured_tracks
-        ? report.unmeasured_tracks + " Spuren lagen außerhalb des Messfensters."
-        : "",
+      report.batch_review === "no_conforming_parts"
+        ? "Prüflauf manuell prüfen. Kein Ring wurde als einwandfrei bewertet. Beleuchtung, Kamerafokus und Referenzteile prüfen. Die Einzelwerte bleiben sichtbar."
+        : report.unmeasured_tracks
+          ? report.unmeasured_tracks +
+            " Spuren lagen außerhalb des Messfensters."
+          : "",
+      report.batch_review !== "none",
     );
   } catch (err) {
     info(
@@ -292,6 +298,7 @@ $("export").onclick = () => {
       "score",
       "samples",
       "model",
+      "batch_review",
     ],
   ];
   for (const e of inspection.events)
@@ -305,6 +312,7 @@ $("export").onclick = () => {
       e.score,
       e.observations.length,
       inspection.model,
+      inspection.batch_review,
     ]);
   const href = URL.createObjectURL(
     new Blob([rows.map((x) => x.join(",")).join("\r\n") + "\r\n"], {
@@ -356,7 +364,7 @@ function showMetrics() {
     const m = comparison.augmented.video_shift[k];
     const box = tag("div", name);
     box.append(
-      tag("b", m.fp + " von 7 Fehlalarmen"),
+      tag("b", m.fp + " von 7 Gutteilen aussortiert"),
       tag("span", m.tp + " von 5 Fehlerteilen erkannt"),
     );
     $("compare").append(box);
@@ -364,6 +372,7 @@ function showMetrics() {
 }
 async function tab(metrics) {
   stop();
+  $("message").hidden = metrics || !$("message").textContent;
   $("review").hidden = metrics;
   $("metrics").hidden = !metrics;
   $("mainTab").classList.toggle("selected", !metrics);

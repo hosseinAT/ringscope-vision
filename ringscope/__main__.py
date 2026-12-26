@@ -12,7 +12,10 @@ from .synthetic import fixtures, sequence
 
 
 def media_samples() -> None:
+    from .robustness import SCENARIOS, simulate
+
     fixtures(HOME / "media")
+    simulate(SCENARIOS[-1], HOME / "media" / "glare.mp4")
     sequence(HOME / "media" / "stress.mp4", seed=91000, glare=True)
 
 

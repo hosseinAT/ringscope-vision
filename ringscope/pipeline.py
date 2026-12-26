@@ -33,6 +33,15 @@ def verdict(values: list[Evidence], is_video: bool) -> tuple[str, float, int]:
     return state, score, chosen
 
 
+def batch_review(counts: Counter, unmeasured: int) -> str:
+    """Surface suspicious batches for human review, preserving the raw predictions."""
+    if unmeasured:
+        return "missing_measurement"
+    if sum(counts.values()) >= 8 and not counts["pass"]:
+        return "no_conforming_parts"
+    return "none"
+
+
 def inspect(data: bytes, model: Inspector, previews: bool = True) -> dict:
     start = perf_counter()
     kind = media.validate(data)
@@ -102,6 +111,7 @@ def inspect(data: bytes, model: Inspector, previews: bool = True) -> dict:
     counts = Counter(event["state"] for event in events)
     return dict(
         schema=1,
+        batch_review=batch_review(counts, len(tracker.tracks) - len(events)),
         kind=kind,
         source=hashlib.sha256(data).hexdigest(),
         model=model.version,
@@ -123,9 +133,15 @@ def export_csv(report: dict) -> str:
     out = io.StringIO()
     writer = csv.writer(out)
     columns = ["id", "state", "tick", "seconds", "score", "patchcore", "autoencoder"]
-    writer.writerow([*columns, "samples", "model", "source"])
+    writer.writerow([*columns, "samples", "model", "source", "batch_review"])
     for row in report["events"]:
         writer.writerow(
-            [*[row[k] for k in columns], len(row["observations"]), report["model"], report["source"]]
+            [
+                *[row[k] for k in columns],
+                len(row["observations"]),
+                report["model"],
+                report["source"],
+                report["batch_review"],
+            ]
         )
     return out.getvalue()

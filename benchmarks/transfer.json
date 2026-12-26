@@ -1,0 +1,470 @@
+[
+  {
+    "scenario": {
+      "name": "slow",
+      "seed": 105000,
+      "advance": 16,
+      "blur": 3,
+      "gain": 1.08,
+      "glare": false
+    },
+    "frames": 305,
+    "counts": {
+      "good": {
+        "pass": 0,
+        "review": 8,
+        "reject": 0,
+        "unseen": 0
+      },
+      "fault": {
+        "pass": 0,
+        "review": 0,
+        "reject": 8,
+        "unseen": 0
+      }
+    },
+    "unmatched_tracks": 0,
+    "cases": [
+      {
+        "seed": 105000,
+        "frame": 31,
+        "fault": "stain",
+        "id": 1,
+        "state": "reject",
+        "score": 1.96032
+      },
+      {
+        "seed": 105001,
+        "frame": 47,
+        "fault": "normal",
+        "id": 2,
+        "state": "review",
+        "score": 1.08711
+      },
+      {
+        "seed": 105002,
+        "frame": 63,
+        "fault": "normal",
+        "id": 3,
+        "state": "review",
+        "score": 0.97159
+      },
+      {
+        "seed": 105003,
+        "frame": 79,
+        "fault": "pit",
+        "id": 4,
+        "state": "reject",
+        "score": 2.74168
+      },
+      {
+        "seed": 105004,
+        "frame": 95,
+        "fault": "normal",
+        "id": 5,
+        "state": "review",
+        "score": 1.06866
+      },
+      {
+        "seed": 105005,
+        "frame": 111,
+        "fault": "normal",
+        "id": 6,
+        "state": "review",
+        "score": 1.07648
+      },
+      {
+        "seed": 105006,
+        "frame": 127,
+        "fault": "hairline",
+        "id": 7,
+        "state": "reject",
+        "score": 1.59915
+      },
+      {
+        "seed": 105007,
+        "frame": 143,
+        "fault": "normal",
+        "id": 8,
+        "state": "review",
+        "score": 1.03016
+      },
+      {
+        "seed": 105008,
+        "frame": 159,
+        "fault": "normal",
+        "id": 9,
+        "state": "review",
+        "score": 1.04432
+      },
+      {
+        "seed": 105009,
+        "frame": 175,
+        "fault": "hairline",
+        "id": 10,
+        "state": "reject",
+        "score": 1.54061
+      },
+      {
+        "seed": 105010,
+        "frame": 191,
+        "fault": "stain",
+        "id": 11,
+        "state": "reject",
+        "score": 2.04194
+      },
+      {
+        "seed": 105011,
+        "frame": 207,
+        "fault": "scratch",
+        "id": 12,
+        "state": "reject",
+        "score": 2.47032
+      },
+      {
+        "seed": 105012,
+        "frame": 223,
+        "fault": "normal",
+        "id": 13,
+        "state": "review",
+        "score": 0.97977
+      },
+      {
+        "seed": 105013,
+        "frame": 239,
+        "fault": "normal",
+        "id": 14,
+        "state": "review",
+        "score": 1.04985
+      },
+      {
+        "seed": 105014,
+        "frame": 255,
+        "fault": "scratch",
+        "id": 15,
+        "state": "reject",
+        "score": 2.39217
+      },
+      {
+        "seed": 105015,
+        "frame": 271,
+        "fault": "pit",
+        "id": 16,
+        "state": "reject",
+        "score": 3.04442
+      }
+    ]
+  },
+  {
+    "scenario": {
+      "name": "fast",
+      "seed": 116000,
+      "advance": 32,
+      "blur": 7,
+      "gain": 0.91,
+      "glare": false
+    },
+    "frames": 154,
+    "counts": {
+      "good": {
+        "pass": 0,
+        "review": 4,
+        "reject": 4,
+        "unseen": 0
+      },
+      "fault": {
+        "pass": 0,
+        "review": 0,
+        "reject": 8,
+        "unseen": 0
+      }
+    },
+    "unmatched_tracks": 0,
+    "cases": [
+      {
+        "seed": 116000,
+        "frame": 16,
+        "fault": "normal",
+        "id": 1,
+        "state": "review",
+        "score": 1.03425
+      },
+      {
+        "seed": 116001,
+        "frame": 24,
+        "fault": "scratch",
+        "id": 2,
+        "state": "reject",
+        "score": 1.97275
+      },
+      {
+        "seed": 116002,
+        "frame": 32,
+        "fault": "normal",
+        "id": 3,
+        "state": "reject",
+        "score": 1.14588
+      },
+      {
+        "seed": 116003,
+        "frame": 40,
+        "fault": "pit",
+        "id": 4,
+        "state": "reject",
+        "score": 2.27364
+      },
+      {
+        "seed": 116004,
+        "frame": 48,
+        "fault": "normal",
+        "id": 5,
+        "state": "review",
+        "score": 1.01319
+      },
+      {
+        "seed": 116005,
+        "frame": 56,
+        "fault": "stain",
+        "id": 6,
+        "state": "reject",
+        "score": 1.92261
+      },
+      {
+        "seed": 116006,
+        "frame": 64,
+        "fault": "hairline",
+        "id": 7,
+        "state": "reject",
+        "score": 1.14482
+      },
+      {
+        "seed": 116007,
+        "frame": 72,
+        "fault": "normal",
+        "id": 8,
+        "state": "reject",
+        "score": 1.12238
+      },
+      {
+        "seed": 116008,
+        "frame": 80,
+        "fault": "scratch",
+        "id": 9,
+        "state": "reject",
+        "score": 2.18534
+      },
+      {
+        "seed": 116009,
+        "frame": 88,
+        "fault": "stain",
+        "id": 10,
+        "state": "reject",
+        "score": 1.87329
+      },
+      {
+        "seed": 116010,
+        "frame": 96,
+        "fault": "normal",
+        "id": 11,
+        "state": "review",
+        "score": 1.06553
+      },
+      {
+        "seed": 116011,
+        "frame": 104,
+        "fault": "pit",
+        "id": 12,
+        "state": "reject",
+        "score": 2.47655
+      },
+      {
+        "seed": 116012,
+        "frame": 112,
+        "fault": "hairline",
+        "id": 13,
+        "state": "reject",
+        "score": 1.1992
+      },
+      {
+        "seed": 116013,
+        "frame": 120,
+        "fault": "normal",
+        "id": 14,
+        "state": "reject",
+        "score": 1.12163
+      },
+      {
+        "seed": 116014,
+        "frame": 128,
+        "fault": "normal",
+        "id": 15,
+        "state": "review",
+        "score": 1.02188
+      },
+      {
+        "seed": 116015,
+        "frame": 136,
+        "fault": "normal",
+        "id": 16,
+        "state": "reject",
+        "score": 1.17222
+      }
+    ]
+  },
+  {
+    "scenario": {
+      "name": "sustained_glare",
+      "seed": 127000,
+      "advance": 25,
+      "blur": 5,
+      "gain": 1.12,
+      "glare": true
+    },
+    "frames": 192,
+    "counts": {
+      "good": {
+        "pass": 0,
+        "review": 0,
+        "reject": 8,
+        "unseen": 0
+      },
+      "fault": {
+        "pass": 0,
+        "review": 0,
+        "reject": 8,
+        "unseen": 0
+      }
+    },
+    "unmatched_tracks": 0,
+    "cases": [
+      {
+        "seed": 127000,
+        "frame": 20,
+        "fault": "stain",
+        "id": 1,
+        "state": "reject",
+        "score": 2.40945
+      },
+      {
+        "seed": 127001,
+        "frame": 30,
+        "fault": "normal",
+        "id": 2,
+        "state": "reject",
+        "score": 2.02509
+      },
+      {
+        "seed": 127002,
+        "frame": 40,
+        "fault": "scratch",
+        "id": 3,
+        "state": "reject",
+        "score": 2.30283
+      },
+      {
+        "seed": 127003,
+        "frame": 50,
+        "fault": "hairline",
+        "id": 4,
+        "state": "reject",
+        "score": 2.14406
+      },
+      {
+        "seed": 127004,
+        "frame": 60,
+        "fault": "normal",
+        "id": 5,
+        "state": "reject",
+        "score": 1.89064
+      },
+      {
+        "seed": 127005,
+        "frame": 70,
+        "fault": "normal",
+        "id": 6,
+        "state": "reject",
+        "score": 2.40997
+      },
+      {
+        "seed": 127006,
+        "frame": 80,
+        "fault": "pit",
+        "id": 7,
+        "state": "reject",
+        "score": 3.06904
+      },
+      {
+        "seed": 127007,
+        "frame": 90,
+        "fault": "normal",
+        "id": 8,
+        "state": "reject",
+        "score": 2.22669
+      },
+      {
+        "seed": 127008,
+        "frame": 100,
+        "fault": "stain",
+        "id": 9,
+        "state": "reject",
+        "score": 2.2927
+      },
+      {
+        "seed": 127009,
+        "frame": 110,
+        "fault": "pit",
+        "id": 10,
+        "state": "reject",
+        "score": 2.97448
+      },
+      {
+        "seed": 127010,
+        "frame": 120,
+        "fault": "normal",
+        "id": 11,
+        "state": "reject",
+        "score": 2.20185
+      },
+      {
+        "seed": 127011,
+        "frame": 130,
+        "fault": "normal",
+        "id": 12,
+        "state": "reject",
+        "score": 1.9458
+      },
+      {
+        "seed": 127012,
+        "frame": 140,
+        "fault": "hairline",
+        "id": 13,
+        "state": "reject",
+        "score": 2.19165
+      },
+      {
+        "seed": 127013,
+        "frame": 150,
+        "fault": "normal",
+        "id": 14,
+        "state": "reject",
+        "score": 1.97083
+      },
+      {
+        "seed": 127014,
+        "frame": 160,
+        "fault": "scratch",
+        "id": 15,
+        "state": "reject",
+        "score": 2.30555
+      },
+      {
+        "seed": 127015,
+        "frame": 170,
+        "fault": "normal",
+        "id": 16,
+        "state": "reject",
+        "score": 2.12895
+      }
+    ]
+  }
+]

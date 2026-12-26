@@ -20,7 +20,7 @@ from .pipeline import inspect
 from .settings import HOME
 
 SITE = Path(__file__).parent / "web"
-SAMPLES = {"line": "line.mp4", "stress": "stress.mp4", "image": "scratch.png"}
+SAMPLES = {"line": "line.mp4", "stress": "stress.mp4", "glare": "glare.mp4", "image": "scratch.png"}
 gate = BoundedSemaphore(1)
 
 

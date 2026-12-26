@@ -13,7 +13,7 @@ env:
   AZURE_CORE_COLLECT_TELEMETRY: "no"
 jobs:
   quality:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     name: Vision, tracking and storage
     timeout-minutes: 18
     steps:
@@ -47,7 +47,9 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/az" --no-fund --no-audit --ignore-scripts azurite@3.35.0
           PATH="$RUNNER_TEMP/az/node_modules/.bin:$PATH" bash scripts/azure_local.sh
       - name: Recompute evaluation results
-        run: python -m ringscope evaluate
+        run: |
+          python -m ringscope evaluate
+          python -m ringscope.robustness
       - name: Test live and offline review interfaces
         run: |
           python -m playwright install --with-deps --only-shell chromium
@@ -59,10 +61,11 @@ jobs:
           path: |
             runtime/inspect.html
             runtime/reports/*.json
+            runtime/transfer/transfer.json
           retention-days: 7
   packaging:
     name: Container and Bicep
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 16
     steps:
       - uses: actions/checkout@v6
